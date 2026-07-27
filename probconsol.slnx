@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="probconsol/probconsol.vcxproj" Id="84fe5e57-f05b-401d-8abf-6a365db01c7a" />
+</Solution>
